@@ -463,7 +463,8 @@
 		}
 	}
 
-	$(window).on('load', function () {
+	// Hide when the DOM is ready, not after every image has downloaded
+	$(document).ready(function () {
 		handlePreloader();
 	});
 

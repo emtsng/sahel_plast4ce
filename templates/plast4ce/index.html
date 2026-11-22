@@ -60,7 +60,7 @@
             </div>
             <div class="col-lg-6 col-xl-6 wow fadeInLeft" data-wow-delay=".4s">
                 <div class="about-img">
-                    <img src="{% static 'plast4ce/img/choose_us.jpg' %}" alt="">
+                    <img loading="lazy" decoding="async" src="{% static 'plast4ce/img/choose_us.jpg' %}" alt="">
                 </div>
             </div>
         </div>
@@ -79,10 +79,10 @@
                 <div class="services-two_single">
                     <div class="services-two_img-box">
                         <div class="services-two_img">
-                            <img src="{% static s.image %}" alt="{{ s.title }}">
+                            <img loading="lazy" decoding="async" src="{% static s.image %}" alt="{{ s.title }}">
                         </div>
                         <div class="services-two_icon">
-                            <img src="{% static s.list_icon %}" alt="">
+                            <img loading="lazy" decoding="async" src="{% static s.list_icon %}" alt="">
                         </div>
                     </div>
                     <div class="services-two_content">
@@ -113,9 +113,9 @@
                     <div class="project-single">
                         <div class="project-img">
                             {% if p.image_url %}
-                            <img src="{{ p.image_url }}" alt="{{ p.title }}">
+                            <img loading="lazy" decoding="async" src="{{ p.image_url }}" alt="{{ p.title }}">
                             {% else %}
-                            <img src="{% static p.image %}" alt="{{ p.title }}">
+                            <img loading="lazy" decoding="async" src="{% static p.image %}" alt="{{ p.title }}">
                             {% endif %}
                         </div>
                         <div class="project-content">
@@ -153,7 +153,7 @@
                     {% for t in testimonials %}
                     <div class="testimonial-inner d-flex flex-column flex-md-row align-items-center gap-4">
                         <div class="testimonial-img">
-                            <img src="{% static t.image %}" alt="{{ t.name }}">
+                            <img loading="lazy" decoding="async" src="{% static t.image %}" alt="{{ t.name }}">
                         </div>
                         <div class="testimonial-content text-start">
                             <p>{{ t.quote }}</p>
