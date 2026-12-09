@@ -11,6 +11,7 @@
 .env.test.local
 .env.production.local
 .venv
+.venv_deps/
 .vscode
 .idea
 .pytest_cache

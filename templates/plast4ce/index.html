@@ -1,6 +1,13 @@
 {% extends "plast4ce/site_base.html" %}
 {% load static %}
 {% block title %}{{ site_name }} — {{ division_tagline }}{% endblock %}
+{% block head_preload %}
+    {% with slide=hero_slides.0 %}
+        {% if slide %}
+            <link rel="preload" as="image" href="{% static slide.image %}">
+        {% endif %}
+    {% endwith %}
+{% endblock %}
 {% block content %}
 <div class="homepage-slides">
     {% for slide in hero_slides %}

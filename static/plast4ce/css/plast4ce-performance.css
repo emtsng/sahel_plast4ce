@@ -1,0 +1,25 @@
+/**
+ * Lightweight performance tweaks — no template JS rewrite required.
+ */
+.preloader {
+  display: none !important;
+}
+
+img[loading="lazy"] {
+  content-visibility: auto;
+}
+
+.homepage-slides .single-slide-item:first-child .image-layer {
+  content-visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

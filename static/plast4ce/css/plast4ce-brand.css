@@ -1,0 +1,106 @@
+/**
+ * Sahel Plast4CE brand layer — aligned with mobile app tokens.
+ * primary #1B5E20, secondary #00897B, accent #FFB300
+ */
+:root {
+  --sp-primary: #1b5e20;
+  --sp-primary-dark: #145218;
+  --sp-secondary: #00897b;
+  --sp-accent: #ffb300;
+  --sp-surface: #f8fafc;
+  --sp-text: #111827;
+  --sp-muted: #4b5563;
+}
+
+body {
+  color: var(--sp-text);
+}
+
+.main-btn.primary,
+.main-btn.border-btn:hover,
+.hero-area-content .main-btn.primary {
+  background: var(--sp-primary) !important;
+  border-color: var(--sp-primary) !important;
+}
+
+.main-btn.primary:hover {
+  background: var(--sp-secondary) !important;
+  border-color: var(--sp-secondary) !important;
+}
+
+.main-btn.border-btn {
+  border-color: var(--sp-primary) !important;
+  color: var(--sp-primary) !important;
+}
+
+.header-area .main-btn.primary {
+  background: var(--sp-primary) !important;
+  border-color: var(--sp-primary) !important;
+}
+
+.header-area .main-btn.primary:hover {
+  background: var(--sp-accent) !important;
+  border-color: var(--sp-accent) !important;
+  color: #111827 !important;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover,
+.section-title h6,
+.featured-icon i,
+.services-two_arrow span,
+a:hover {
+  color: var(--sp-primary) !important;
+}
+
+.sky-bg {
+  background-color: #eef6f0 !important;
+}
+
+.footer-area {
+  background: var(--sp-primary-dark) !important;
+}
+
+.single-slide-item .overlay {
+  background: linear-gradient(
+    105deg,
+    rgba(20, 82, 24, 0.88) 0%,
+    rgba(27, 94, 32, 0.55) 45%,
+    rgba(0, 137, 123, 0.35) 100%
+  ) !important;
+}
+
+.logo_navbar img,
+.logo_footer img {
+  height: 48px;
+  width: auto;
+  max-width: 200px;
+  object-fit: contain;
+}
+
+.logo_footer img {
+  filter: brightness(0) invert(1);
+  opacity: 0.95;
+}
+
+.sticky-area.is-sticky {
+  box-shadow: 0 4px 24px rgba(17, 24, 39, 0.08);
+  background: #fff !important;
+}
+
+.section-title h2 {
+  color: var(--sp-text);
+}
+
+.featured-area .featured-title h5 span.counting {
+  color: var(--sp-secondary) !important;
+}
+
+.services-two_btn:hover,
+.services-two_arrow {
+  background: var(--sp-primary) !important;
+}
+
+.services-two_arrow:hover {
+  background: var(--sp-secondary) !important;
+}

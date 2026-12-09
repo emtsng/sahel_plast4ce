@@ -16,11 +16,11 @@
     <link href="{% static 'plast4ce/css/nice-select.css' %}" rel="stylesheet">
     <link href="{% static 'plast4ce/css/style.css' %}" rel="stylesheet">
     <link href="{% static 'plast4ce/css/responsive.css' %}" rel="stylesheet">
+    <link href="{% static 'plast4ce/css/plast4ce-brand.css' %}" rel="stylesheet">
+    <link href="{% static 'plast4ce/css/plast4ce-performance.css' %}" rel="stylesheet">
 {% endblock %}
-{% block head_scripts %}
-    <script src="{% static 'plast4ce/js/jquery-1.12.4.min.js' %}"></script>
-{% endblock %}
-{% block preloader_section %}<div class="preloader"></div>{% endblock %}
+{% block head_scripts %}{% endblock %}
+{% block preloader_section %}{% endblock %}
 {% block layout_header %}{% include 'partials/plast4ce/header.html' %}{% endblock %}
 {% block layout_footer %}{% include 'partials/plast4ce/footer.html' %}{% endblock %}
 {% block layout_scripts %}{% include 'partials/plast4ce/scripts.html' %}{% endblock %}

@@ -17,7 +17,14 @@
                 <div class="header-inner-box">
                     <div class="logo logo_navbar">
                         <a class="navbar-brand" href="/">
-                            <img src="{% static 'plast4ce/img/logo.png' %}" alt="{{ site_name }}">
+                            <img
+                                src="{% static 'plast4ce/img/logo.png' %}"
+                                alt="{{ site_name }}"
+                                width="48"
+                                height="48"
+                                decoding="async"
+                                fetchpriority="high"
+                            >
                         </a>
                     </div>
                     <div class="main-menu">
