@@ -1,12 +1,7 @@
 """Site copy sourced from SAHEL-Plast4CE company profile (PDF)."""
 
 SITE_NAME = 'Sahel Plast4CE'
-HERO_HEADLINE = 'Plastics for circular economy'
-TAGLINE = 'Plastic recovery & recycling'
-BRAND_LOCKUP_TAGLINE = 'PLASTIC RECOVERY & RECYCLING'
-OPERATING_STATES_LABEL = 'Gombe, Taraba & Abuja'
-OPERATING_STATES_LONG = 'Gombe, Taraba, and Abuja'
-PORTAL_URL = 'https://portal.sahelplast4ce.com'
+TAGLINE = 'Plastics for circular economy'
 
 PARENT_COMPANY = 'SAHEL Enerlog Services Limited'
 COMPANY_WEBSITE_LABEL = 'www.sahelenerlog.com'
@@ -16,18 +11,21 @@ CONTACT_ADDRESS = 'Gombe Industrial Park, Gombe State, Nigeria'
 CONTACT_PHONE_DISPLAY = '+234 806 776 6435'
 CONTACT_PHONE_TEL = '+2348067766435'
 
+PORTAL_URL = 'https://portal.sahelplast4ce.com/'
+LOCATIONS_LINE = 'Gombe, Taraba and Abuja (Gwarimpa baling station)'
+
 COMPANY_PROFILE_PDF = 'plast4ce/documents/SAHEL-Plast4CE-Profile.pdf'
 
 HERO_SUBTITLE = (
     'Industrial-scale recycling aligned with Nigeria’s plastic waste policy and NDCs—'
-    f'from community collection in {OPERATING_STATES_LONG} to traceable PET and PP recyclate.'
+    'from community collection in Gombe, Taraba and Abuja to traceable PET and PP recyclate.'
 )
 
 HERO_SLIDES = [
     {
         'image': 'plast4ce/img/carousel_slides/1.jpg',
         'eyebrow': SITE_NAME,
-        'title': HERO_HEADLINE,
+        'title': TAGLINE,
         'subtitle': HERO_SUBTITLE,
         'cta_label': 'Learn more',
         'cta_url_name': 'plast4ce:plast4ce_about',
@@ -45,7 +43,7 @@ HERO_SLIDES = [
     },
     {
         'image': 'plast4ce/img/carousel_slides/3.jpg',
-        'eyebrow': OPERATING_STATES_LABEL,
+        'eyebrow': 'Gombe · Taraba · Abuja',
         'title': 'Community-first recycling',
         'subtitle': (
             'Fair pricing for reclaimers, cluster programmes, and logistics strength from SAHEL Enerlog—'
@@ -63,7 +61,7 @@ HOME_ABOUT_HIGHLIGHT = (
     f'{PARENT_COMPANY}, backed by logistics, haulage, and port infrastructure experience.'
 )
 HOME_ABOUT_BODY = (
-    f'Operations start in {OPERATING_STATES_LONG} and are designed to scale across Nigeria: '
+    'We operate in Gombe and Taraba States and at our baling station in Gwarimpa, Abuja, and are built to scale across Nigeria: '
     'collection and baling, community reclaimers networks, washing and flaking, with a roadmap to '
     'rPET and rPP pellets for converters and EPR partners.'
 )
@@ -81,15 +79,16 @@ ABOUT_INTRO = (
 
 ABOUT_OPERATIONS = (
     'With this foundation, we offer reliable collection, sorting, and industrial recycling of plastic—'
-    f'starting in {OPERATING_STATES_LONG} and designed to scale across Nigeria. Our aim is straightforward: '
+    'in Gombe and Taraba States and at our Gwarimpa baling station in Abuja, designed to scale across Nigeria. Our aim is straightforward: '
     'to keep plastics in circulation as a resource, not as pollution, while creating decent work and '
     'supporting Nigeria’s climate and circular economy goals.'
 )
 
 ABOUT_CONTEXT = (
-    'Nigeria generates well over a million tonnes of plastic waste every year, with less than 10% '
-    'currently recycled. The National Policy on Plastic Waste Management and Extended Producer '
-    'Responsibility (EPR) guidelines call for a 5R hierarchy—reduce, repair, reuse, recycle, and recovery. '
+    'Nigeria generates an estimated 2.5 million tonnes of plastic waste every year, and less than 12% '
+    'is recycled. The National Environmental (Plastic Waste Control) Regulations, 2026, now extend '
+    'producer responsibility (EPR) across the plastics value chain, building on the National Policy on '
+    'Plastic Waste Management and its 5R hierarchy—reduce, repair, reuse, recycle, and recovery. '
     'Nigeria’s Nationally Determined Contributions (NDCs) also promote a more circular, low-carbon waste '
     'sector, including recycling and green jobs. That creates demand for trusted, industrial-scale '
     'recyclers with traceable, policy-aligned services and consistent supply of high-quality recycled polymers.'
@@ -102,7 +101,7 @@ VISION_TEXT = (
 )
 
 WHY_PARTNER_HEADING_LINE1 = 'Why partner with'
-WHY_PARTNER_HEADING_LINE2 = 'Sahel Waste2Wealth?'
+WHY_PARTNER_HEADING_LINE2 = 'Sahel Plast4CE?'
 
 WHY_PARTNER_ITEMS = [
     {
@@ -166,7 +165,7 @@ SERVICE_ITEMS = [
         'id': 2,
         'title': 'Sorting, washing & flaking',
         'excerpt': (
-            'Safe sorting and baling at our stations in Gombe and Jalingo; crushing and washing with a '
+            'Safe sorting and baling at our stations in Gombe, Jalingo and Gwarimpa (Abuja); crushing and washing with a '
             'roadmap to rPET and rPP pellet production.'
         ),
         'image': 'plast4ce/img/service/service_2.jpg',
@@ -225,7 +224,7 @@ PROJECT_ITEMS = [
         'image': 'plast4ce/img/project/1.jpg',
         'excerpt': 'Sorting, baling, awareness, and community programmes building source-segregation habits.',
         'body': (
-            'Safe sorting and baling at stations in Gombe and Jalingo, with awareness, training, and '
+            'Safe sorting and baling at stations in Gombe, Jalingo and Gwarimpa (Abuja), with awareness, training, and '
             'community programmes that build practical source-segregation habits in homes and schools—'
             'improving feedstock quality and household income as part of a just transition.'
         ),
@@ -234,7 +233,7 @@ PROJECT_ITEMS = [
         'id': 2,
         'title': 'National scale-up roadmap',
         'image': 'plast4ce/img/project/1.jpg',
-        'excerpt': f'Designed to expand beyond {OPERATING_STATES_LONG} with traceable flows and logistics strength.',
+        'excerpt': 'Designed to expand beyond Gombe and Taraba with traceable flows and logistics strength.',
         'body': (
             'Our model is built to scale: two sourcing models—industrial stations and community networks—'
             'create a diversified feedstock base and transparent material flows, with integrated logistics '
@@ -243,44 +242,38 @@ PROJECT_ITEMS = [
     },
 ]
 
-TESTIMONIALS = [
+PLANS = [
     {
-        'quote': (
-            'Sahel Plast4CE gives us traceable recovered volumes and stable quality specs, which makes our '
-            'EPR and packaging reporting much easier.'
-        ),
-        'name': 'Amina Yusuf',
-        'role': 'Sustainability Manager, FMCG partner',
-        'image': 'plast4ce/img/team/abbas.png',
+        'name': 'Community collection',
+        'tagline': 'For households, pickers and collector clusters',
+        'features': [
+            'Sell PET and PP at our stations',
+            'Certified scale and a receipt for every sale',
+            'Payment the same day',
+        ],
     },
     {
-        'quote': (
-            'Their team coordinates community collection professionally and keeps pricing transparent, so our '
-            'cluster network can plan volumes with confidence.'
-        ),
-        'name': 'Haruna T. Zango',
-        'role': 'Community Cluster Lead',
-        'image': 'plast4ce/img/team/haruna.png',
+        'name': 'Institutional partnership',
+        'tagline': 'For campuses, hospitals, offices and estates',
+        'features': [
+            'Free branded collection bins',
+            'Scheduled pick-ups',
+            'Monthly certificate of kilograms recovered',
+        ],
     },
     {
-        'quote': (
-            'From pickup to processing updates, communication is clear and reliable. That consistency helps '
-            'us secure feedstock for recycling operations month after month.'
-        ),
-        'name': 'Engr. Abubakar Ahmad',
-        'role': 'Supply Chain Partner',
-        'image': 'plast4ce/img/team/sadiq.png',
-    },
-    {
-        'quote': (
-            'The programme creates practical income opportunities for youth while improving waste sorting '
-            'discipline in our communities.'
-        ),
-        'name': 'Ismail I. Abubakar',
-        'role': 'Project Delivery Partner',
-        'image': 'plast4ce/img/team/ismail.png',
+        'name': 'Recyclate supply and EPR',
+        'tagline': 'For converters, brands and PROs',
+        'features': [
+            'PET and PP bales and washed flakes',
+            'Traceable volumes for EPR reporting',
+            'Quality specifications agreed per contract',
+        ],
     },
 ]
+
+# Testimonials are hidden until we have quotes from real external partners.
+TESTIMONIALS = []
 
 TEAM_MEMBERS = [
     {
@@ -378,11 +371,6 @@ GALLERY_IMAGES = [
     {
         'src': 'plast4ce/img/service-details/plastic_recycle.jpg',
         'alt': 'Plastic recycling stream',
-        'category': 'Materials',
-    },
-    {
-        'src': 'plast4ce/img/service-details/paper_recycle.jpg',
-        'alt': 'Paper recycling stream',
         'category': 'Materials',
     },
 ]

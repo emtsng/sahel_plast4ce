@@ -1,171 +1,388 @@
 /**
- * Sahel Plast4CE — official stem lockup (P + bottle + Sahel wordmark).
- * Forest green field, sand/orange sun & “4”.
+ * Sahel Plast4CE brand layer.
+ * Colours and type taken from the official lockup (P + bottle + SAHEL stem):
+ * forest green field, gold sun and "4", orange dunes, warm ivory paper.
+ * Loaded after style.css so it overrides the theme.
  */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+
 :root {
-  --hub-font-brand: "Montserrat", "Manrope", sans-serif;
-  --sp-primary: #0f4d26;
-  --sp-primary-dark: #0a3d24;
-  --sp-secondary: #1b6b38;
-  --sp-accent: #e8a317;
-  --sp-sand: #c4874a;
-  --sp-surface: #f8fafc;
-  --sp-text: #111827;
-  --sp-muted: #4b5563;
+  --sp-forest: #1E4A33;      /* deep green: headers, footer, primary buttons */
+  --sp-green: #2C6E48;       /* the P */
+  --sp-field: #3F8F5F;       /* lockup background green */
+  --sp-gold: #F6C56B;        /* sun and the "4" */
+  --sp-orange: #E08A2B;      /* dunes */
+  --sp-rust: #A2521A;        /* orange for text on light backgrounds (AA contrast) */
+  --sp-ivory: #FBF8F1;
+  --sp-sand: #F7F2E7;
+  --sp-line: #E3DACA;
+  --sp-text: #14211A;
+  --sp-muted: #4A5A50;
+
+  /* kept for older rules that still reference them */
+  --sp-primary: var(--sp-forest);
+  --sp-primary-dark: #163D2A;
+  --sp-secondary: var(--sp-green);
+  --sp-accent: var(--sp-gold);
+  --sp-surface: var(--sp-ivory);
+}
+
+/* ---------- Type ---------- */
+body,
+p,
+li,
+input,
+textarea,
+select,
+.nice-select {
+  font-family: "Inter", Arial, sans-serif !important;
 }
 
 body {
   color: var(--sp-text);
+  background: #fff;
 }
 
-.main-btn.primary,
-.main-btn.border-btn:hover,
-.hero-area-content .main-btn.primary {
-  background: var(--sp-primary) !important;
-  border-color: var(--sp-primary) !important;
+p {
+  color: var(--sp-muted);
 }
 
-.main-btn.primary:hover {
-  background: var(--sp-secondary) !important;
-  border-color: var(--sp-secondary) !important;
+h1, h2, h3, h4, h5, h6,
+.section-title h1,
+.section-title h2,
+.navbar-nav .nav-link,
+.main-btn,
+.site-btn,
+.featured-title h5,
+.footer-area h6 {
+  font-family: "Poppins", Arial, sans-serif !important;
+  letter-spacing: -0.01em;
 }
 
-.main-btn.border-btn {
-  border-color: var(--sp-primary) !important;
-  color: var(--sp-primary) !important;
+.section-title h2 {
+  color: var(--sp-forest);
+  font-weight: 700;
 }
 
-.header-area .main-btn.primary {
-  background: var(--sp-primary) !important;
-  border-color: var(--sp-primary) !important;
-}
-
-.header-area .main-btn.primary:hover {
-  background: var(--sp-accent) !important;
-  border-color: var(--sp-accent) !important;
-  color: #111827 !important;
-}
-
-.navbar-nav .nav-link.active,
-.navbar-nav .nav-link:hover,
 .section-title h6,
-.featured-icon i,
-.services-two_arrow span,
-a:hover {
-  color: var(--sp-primary) !important;
+.section-title > p:first-child {
+  color: var(--sp-rust) !important;
+  font-family: "Inter", Arial, sans-serif !important;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 13px;
 }
 
-.sky-bg {
-  background-color: #eef6f0 !important;
+/* ---------- Header and brand lockup ---------- */
+.header-top {
+  background: var(--sp-forest) !important;
+  height: 6px;
+  padding: 0 !important;
+  overflow: hidden;
+  border-bottom: 2px solid var(--sp-gold);
 }
 
-.footer-area {
-  background: var(--sp-primary-dark) !important;
-}
-
-.single-slide-item .overlay {
-  background: linear-gradient(
-    105deg,
-    rgba(10, 61, 36, 0.9) 0%,
-    rgba(15, 77, 38, 0.58) 45%,
-    rgba(27, 107, 56, 0.38) 100%
-  ) !important;
+.header-top * {
+  display: none;
 }
 
 .logo_navbar {
   width: auto !important;
-  max-width: min(300px, 40vw) !important;
-  min-width: 0;
   flex-shrink: 0;
 }
 
-.siteBrandLink {
-  display: flex;
+.sp-lockup {
+  display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
+  gap: 12px;
   text-decoration: none !important;
-  color: inherit;
 }
 
-.siteBrandMark {
-  width: 56px;
-  height: 56px;
-  flex-shrink: 0;
+.sp-lockup img {
+  width: 52px;
+  height: 52px;
   object-fit: contain;
   display: block;
 }
 
-.siteBrandCopy {
+.sp-lockup__text {
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
-  line-height: 1.1;
+  line-height: 1;
 }
 
-.siteBrandName {
-  font-family: var(--hub-font-brand, "Montserrat", sans-serif);
+.sp-lockup__name {
+  font-family: "Poppins", Arial, sans-serif;
   font-weight: 800;
-  font-size: clamp(0.82rem, 1.35vw, 1.05rem);
+  font-size: 20px;
   letter-spacing: 0.02em;
-  color: var(--sp-primary-dark);
+  color: var(--sp-forest);
   white-space: nowrap;
 }
 
-.siteBrandFour {
-  color: var(--sp-accent);
+.sp-lockup__name span {
+  color: var(--sp-orange);
 }
 
-.siteBrandTagline {
-  font-family: var(--hub-font-brand, "Montserrat", sans-serif);
-  font-size: clamp(0.48rem, 0.95vw, 0.62rem);
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--sp-accent);
-  text-transform: uppercase;
+.sp-lockup__tag {
+  margin-top: 5px;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--sp-rust);
   white-space: nowrap;
 }
 
-.hero-area-content .main-btn.primary.hero-cta {
-  background: var(--sp-accent) !important;
-  border-color: var(--sp-accent) !important;
-  color: #1a1a1a !important;
+.sp-lockup--light .sp-lockup__name {
+  color: var(--sp-ivory);
 }
 
-.hero-area-content .main-btn.primary.hero-cta:hover {
-  background: var(--sp-sand) !important;
-  border-color: var(--sp-sand) !important;
-  color: #111827 !important;
+.sp-lockup--light .sp-lockup__name span,
+.sp-lockup--light .sp-lockup__tag {
+  color: var(--sp-gold);
 }
 
-.nav-link--portal {
-  font-weight: 700 !important;
+@media (max-width: 575px) {
+  .sp-lockup__tag { display: none; }
+  .sp-lockup__name { font-size: 17px; }
+  .sp-lockup img { width: 44px; height: 44px; }
 }
 
-.logo_footer img {
-  height: 56px;
-  width: auto;
-  max-width: 160px;
-  object-fit: contain;
+.navbar-nav .nav-link {
+  color: var(--sp-text) !important;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+  color: var(--sp-green) !important;
+}
+
+.header-area .sub-menu a:hover {
+  color: var(--sp-green) !important;
+}
+
+.header-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .sticky-area.is-sticky {
-  box-shadow: 0 4px 24px rgba(17, 24, 39, 0.08);
+  box-shadow: 0 4px 24px rgba(20, 33, 26, 0.08);
   background: #fff !important;
 }
 
-.section-title h2 {
-  color: var(--sp-text);
+/* ---------- Buttons ---------- */
+.main-btn.primary,
+.header-area .main-btn.primary,
+.hero-area-content .main-btn.primary,
+.site-btn {
+  background: var(--sp-forest) !important;
+  border-color: var(--sp-forest) !important;
+  color: #fff !important;
+}
+
+.main-btn.primary:hover,
+.header-area .main-btn.primary:hover,
+.site-btn:hover {
+  background: var(--sp-gold) !important;
+  border-color: var(--sp-gold) !important;
+  color: var(--sp-text) !important;
+}
+
+.hero-area-content .main-btn.primary {
+  background: var(--sp-gold) !important;
+  border-color: var(--sp-gold) !important;
+  color: var(--sp-text) !important;
+}
+
+.hero-area-content .main-btn.primary:hover {
+  background: #fff !important;
+  border-color: #fff !important;
+}
+
+.main-btn.border-btn {
+  border-color: var(--sp-forest) !important;
+  color: var(--sp-forest) !important;
+  background: transparent !important;
+}
+
+.main-btn.border-btn:hover {
+  background: var(--sp-forest) !important;
+  color: #fff !important;
+}
+
+.main-btn.sp-portal-btn {
+  background: transparent !important;
+  border: 2px solid var(--sp-forest) !important;
+  color: var(--sp-forest) !important;
+}
+
+.main-btn.sp-portal-btn:hover {
+  background: var(--sp-forest) !important;
+  color: #fff !important;
+}
+
+a:hover {
+  color: var(--sp-green);
+}
+
+/* ---------- Hero ---------- */
+.single-slide-item .overlay {
+  background: linear-gradient(
+    100deg,
+    rgba(22, 61, 42, 0.94) 0%,
+    rgba(30, 74, 51, 0.78) 45%,
+    rgba(44, 110, 72, 0.35) 100%
+  ) !important;
+}
+
+.hero-area-content .section-title h6 {
+  color: var(--sp-gold) !important;
+}
+
+.hero-area-content .section-title h1 {
+  color: #fff !important;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.hero-area-content p {
+  color: #DDE9E1 !important;
+}
+
+/* ---------- Sections and cards ---------- */
+.sky-bg {
+  background-color: var(--sp-sand) !important;
+}
+
+.featured-icon i,
+.services-two_arrow span {
+  color: var(--sp-green) !important;
 }
 
 .featured-area .featured-title h5 span.counting {
-  color: var(--sp-secondary) !important;
+  color: var(--sp-orange) !important;
 }
 
 .services-two_btn:hover,
 .services-two_arrow {
-  background: var(--sp-primary) !important;
+  background: var(--sp-forest) !important;
 }
 
 .services-two_arrow:hover {
-  background: var(--sp-secondary) !important;
+  background: var(--sp-orange) !important;
+}
+
+.service-icon,
+.single-service .service-icon,
+[class*="service"] .icon {
+  background: var(--sp-forest) !important;
+}
+
+[class*="service"] .icon i,
+.service-icon i {
+  color: var(--sp-gold) !important;
+}
+
+.single-pricing-box {
+  border-top: 4px solid var(--sp-forest);
+}
+
+.single-pricing-box .price {
+  font-size: 22px !important;
+  line-height: 1.35;
+  color: var(--sp-forest) !important;
+}
+
+.single-pricing-box li i {
+  color: var(--sp-green) !important;
+}
+
+/* ---------- Footer ---------- */
+.footer-area {
+  position: relative;
+  background: var(--sp-forest) !important;
+  padding-top: 120px !important;
+}
+
+.footer-area::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
+  height: 72px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 72' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V20Q1080 70 720 34T0 40Z' fill='%23ffffff'/%3E%3Cpath d='M0 40Q360 6 720 34T1440 20V30Q1080 74 720 46T0 52Z' fill='%23F6C56B'/%3E%3Cpath d='M0 52Q360 22 720 46T1440 30V40Q1080 80 720 58T0 62Z' fill='%23E08A2B'/%3E%3C/svg%3E") no-repeat top / 100% 100%;
+  pointer-events: none;
+}
+
+.footer-area h6 {
+  color: var(--sp-gold) !important;
+}
+
+.footer-area p,
+.footer-area li,
+.footer-area a {
+  color: #DDE9E1 !important;
+}
+
+.footer-area a:hover {
+  color: var(--sp-gold) !important;
+}
+
+.footer-area .contact-info {
+  margin-top: 22px;
+}
+
+.footer-bottom,
+.footer-area .footer-bottom {
+  background: #163D2A !important;
+  border-top: 1px solid rgba(246, 197, 107, 0.25);
+}
+
+/* Newsletter button */
+.footer-area button,
+.footer-area .subscribe-btn {
+  background: var(--sp-gold) !important;
+  color: var(--sp-text) !important;
+}
+
+/* ---------- Header fit ---------- */
+.header-btn .main-btn {
+  white-space: nowrap;
+  padding: 12px 22px !important;
+}
+
+.navbar-nav .nav-link {
+  white-space: nowrap;
+}
+
+.navbar-nav .nav-link .nav-dropdown-caret {
+  display: inline-block;
+  margin-left: 2px;
+}
+
+@media (max-width: 1399px) {
+  .header-btn .main-btn.sp-portal-btn { display: none; }
+}
+
+/* ---------- Footer portal call-out ---------- */
+.footer-area .sp-footer-portal .main-btn.primary {
+  background: var(--sp-gold) !important;
+  border-color: var(--sp-gold) !important;
+  color: var(--sp-text) !important;
+}
+
+.footer-area .sp-footer-portal .main-btn.primary:hover {
+  background: #fff !important;
+  border-color: #fff !important;
+}
+
+/* Portal: a menu item on laptops and phones, a header button on wide screens */
+@media (min-width: 1400px) {
+  .sp-nav-portal { display: none; }
 }

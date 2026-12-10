@@ -16,19 +16,18 @@
             <div class="container-fluid">
                 <div class="header-inner-box">
                     <div class="logo logo_navbar">
-                        <a class="navbar-brand siteBrandLink" href="/" aria-label="{{ site_name }} — {{ brand_lockup_tagline }}">
+                        <a class="navbar-brand sp-lockup" href="/" aria-label="{{ site_name }} home">
                             <img
-                                class="siteBrandMark"
-                                src="{% static 'plast4ce/img/logo-mark.png' %}?v=20251210nav2"
+                                src="{% static 'plast4ce/img/logo-icon.png' %}?v=20251210b"
                                 alt=""
-                                width="56"
-                                height="56"
+                                width="52"
+                                height="52"
                                 decoding="async"
                                 fetchpriority="high"
                             >
-                            <span class="siteBrandCopy">
-                                <span class="siteBrandName">SAHEL PLAST<span class="siteBrandFour">4</span>CE</span>
-                                <span class="siteBrandTagline">{{ brand_lockup_tagline }}</span>
+                            <span class="sp-lockup__text">
+                                <span class="sp-lockup__name">SAHEL PLAST<span>4</span>CE</span>
+                                <span class="sp-lockup__tag">PLASTIC RECOVERY &amp; RECYCLING</span>
                             </span>
                         </a>
                     </div>
@@ -62,8 +61,8 @@
                                     <li class="nav-item">
                                         <a class="nav-link {% if nav_section == 'gallery' %}active{% endif %}" href="/gallery/">Gallery</a>
                                     </li>
-                                    <li class="nav-item">
-                                        <a class="nav-link nav-link--portal" href="{{ portal_url }}" rel="noopener noreferrer">Portal</a>
+                                    <li class="nav-item sp-nav-portal">
+                                        <a class="nav-link" href="{{ portal_url }}" rel="noopener">Portal</a>
                                     </li>
                                     <li class="nav-item">
                                         <a class="nav-link nav-link--has-submenu {% if nav_section == 'contact' or nav_section == 'faq' %}active{% endif %}" href="/contact/" aria-haspopup="true">Contact <i class="las la-angle-down nav-dropdown-caret" aria-hidden="true"></i></a>
@@ -77,6 +76,7 @@
                         </nav>
                     </div>
                     <div class="header-btn">
+                        <a href="{{ portal_url }}" class="main-btn sp-portal-btn" rel="noopener">Portal</a>
                         <a href="/contact/" class="main-btn primary">Get a quote</a>
                     </div>
                 </div>

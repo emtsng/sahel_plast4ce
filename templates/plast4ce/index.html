@@ -24,7 +24,7 @@
                             <h1>{{ slide.title }}</h1>
                         </div>
                         <p>{{ slide.subtitle }}</p>
-                        <a href="{% url slide.cta_url_name %}" class="main-btn primary hero-cta mt-30">{{ slide.cta_label }}</a>
+                        <a href="{% url slide.cta_url_name %}" class="main-btn primary mt-30">{{ slide.cta_label }}</a>
                     </div>
                 </div>
             </div>
@@ -144,7 +144,7 @@
     </div>
 </div>
 
-<div class="testimonial-area sky-bg section-padding">
+{% if testimonials %}<div class="testimonial-area sky-bg section-padding">
     <div class="container">
         <div class="row">
             <div class="col-xl-8 offset-xl-2 text-center">
@@ -175,6 +175,6 @@
             </div>
         </div>
     </div>
-</div>
+</div>{% endif %}
 
 {% endblock %}

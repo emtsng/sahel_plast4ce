@@ -14,6 +14,9 @@ from apps.plast4ce.demo_content import (
     CONTACT_ADDRESS,
     CONTACT_PHONE_DISPLAY,
     CONTACT_PHONE_TEL,
+    LOCATIONS_LINE,
+    PORTAL_URL,
+    PLANS,
     HERO_SLIDES,
     HOME_ABOUT_BODY,
     HOME_ABOUT_HIGHLIGHT,
@@ -25,8 +28,6 @@ from apps.plast4ce.demo_content import (
     SERVICE_ITEMS,
     GALLERY_IMAGES,
     GALLERY_VIDEOS,
-    OPERATING_STATES_LONG,
-    OPERATING_STATES_LONG,
     SITE_NAME,
     TAGLINE,
     TESTIMONIALS,
@@ -109,6 +110,8 @@ def _base_context(**extra):
         'company_website_url': COMPANY_WEBSITE_URL,
         'company_website_label': COMPANY_WEBSITE_LABEL,
         'company_profile_pdf': COMPANY_PROFILE_PDF,
+        'portal_url': PORTAL_URL,
+        'locations_line': LOCATIONS_LINE,
     }
     ctx.update(extra)
     return ctx
@@ -120,7 +123,7 @@ def home(request):
         nav_section='home',
         meta_description=(
             f'{SITE_NAME} — plastic collection, sorting, washing, and recyclate supply for PET and PP, '
-            f'aligned with Nigeria’s plastic policy and EPR. Operations in {OPERATING_STATES_LONG}.'
+            'aligned with Nigeria’s plastic policy and EPR. Operations in Gombe, Taraba and Abuja.'
         ),
         hero_slides=HERO_SLIDES,
         home_about_label=HOME_ABOUT_LABEL,
@@ -138,14 +141,14 @@ def home(request):
             {
                 'icon_class': 'las la-map-marked-alt',
                 'count': 3,
-                'heading': 'States',
-                'sub': 'Gombe, Taraba & Abuja hub operations',
+                'heading': 'Locations',
+                'sub': 'Gombe, Taraba and Abuja (Gwarimpa)',
             },
             {
                 'icon_class': 'las la-industry',
-                'count': 10,
-                'heading': 'Percent',
-                'sub': 'national plastic recycling rate context (under 10%)',
+                'count': 12,
+                'heading': 'Under',
+                'sub': '% of Nigeria’s plastic waste is recycled today',
             },
         ],
         services=SERVICE_ITEMS,
@@ -162,7 +165,7 @@ def about(request):
         page_heading='About us',
         breadcrumbs=[('plast4ce:plast4ce_home', 'Home'), (None, 'About')],
         meta_description=(
-            f'About {SITE_NAME}: circular plastics unit of {PARENT_COMPANY}, operating in {OPERATING_STATES_LONG} '
+            f'About {SITE_NAME}: circular plastics unit of {PARENT_COMPANY}, operating in Gombe, Taraba and Abuja '
             'with collection through washing and flaking for PET and PP.'
         ),
         about_intro=ABOUT_INTRO,
@@ -199,7 +202,7 @@ def faq(request):
             {
                 'q': 'Where does Sahel Plast4CE operate?',
                 'a': (
-                    f'Collection, sorting, and processing are active in {OPERATING_STATES_LONG}, with a roadmap '
+                    'Collection, sorting, and processing are active in Gombe and Taraba States and at our Gwarimpa baling station in Abuja, with a roadmap '
                     'to scale across Nigeria—supported by SAHEL Enerlog’s logistics and port links.'
                 ),
             },
@@ -236,18 +239,7 @@ def pricing(request):
         page_heading='Pricing',
         breadcrumbs=[('plast4ce:plast4ce_home', 'Home'), (None, 'Pricing')],
         meta_description=f'Engagement options for recycling, recovery, and sustainability programs with {SITE_NAME}.',
-        plans=[
-            {
-                'name': 'Collection pilot',
-                'amount': '249',
-                'period': 'per month (demo)',
-                'features': [
-                    'Route design workshop',
-                    'Monthly diversion report',
-                    'Processor introductions',
-                ],
-            },
-        ],
+        plans=PLANS,
     )
     return render(request, 'plast4ce/pricing.html', context)
 

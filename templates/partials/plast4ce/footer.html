@@ -4,21 +4,25 @@
         <div class="footer-up">
             <div class="row">
                 <div class="col-lg-4 col-md-6 col-sm-12">
-                    <div class="logo logo_footer">
+                    <a class="sp-lockup sp-lockup--light" href="/" aria-label="{{ site_name }} home">
                         <img
                             loading="lazy"
                             decoding="async"
-                            src="{% static 'plast4ce/img/logo-mark.png' %}?v=20251210stem"
-                            alt="{{ site_name }}"
-                            width="56"
-                            height="56"
+                            src="{% static 'plast4ce/img/logo-icon.png' %}?v=20251210b"
+                            alt=""
+                            width="52"
+                            height="52"
                         >
-                    </div>
+                        <span class="sp-lockup__text">
+                            <span class="sp-lockup__name">SAHEL PLAST<span>4</span>CE</span>
+                            <span class="sp-lockup__tag">PLASTIC RECOVERY &amp; RECYCLING</span>
+                        </span>
+                    </a>
                     <div class="contact-info">
-                        <p><b>Unit:</b> {{ site_name }} — {{ parent_company }}</p>
-                        <p><b>Focus:</b> {{ division_tagline }}</p>
+                        <p><b>A unit of</b> {{ parent_company }}</p>
+                        <p><b>Locations:</b> {{ locations_line }}</p>
                         <p><b>Phone:</b> <a href="tel:{{ contact_phone_tel }}">{{ contact_phone }}</a></p>
-                        <p><b>Web:</b> <a href="{{ company_website_url }}" rel="noopener noreferrer">{{ company_website_label }}</a></p>
+                        <p><b>Group:</b> <a href="{{ company_website_url }}" rel="noopener noreferrer">{{ company_website_label }}</a></p>
                     </div>
                 </div>
                 <div class="col-lg-5 col-md-6 com-sm-12">
@@ -46,14 +50,10 @@
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
-                    <div class="subscribe-form">
-                        <h6>Newsletter</h6>
-                        <form action="#" method="post">
-                            {% csrf_token %}
-                            <input type="email" name="email" placeholder="Your email" required>
-                            <button type="submit"><i class="las la-envelope"></i></button>
-                        </form>
-                        <p>Updates on circularity and collection programs.</p>
+                    <div class="sp-footer-portal">
+                        <h6>Sahel Plast4CE Portal</h6>
+                        <p>Accounts for households, collectors and baling stations, in one place.</p>
+                        <a href="{{ portal_url }}" class="main-btn primary mt-20" rel="noopener">Open the portal</a>
                     </div>
                 </div>
             </div>
@@ -70,16 +70,10 @@
                 </div>
             </div>
             <div class="col-lg-6 col-12">
-                <p class="privacy"><a href="#">Terms</a> <a href="#">Privacy</a> <a href="#">Recycling tips</a></p>
+                <p class="privacy"><a href="{% url 'plast4ce:plast4ce_faq' %}">FAQ</a> <a href="{% url 'plast4ce:plast4ce_contact' %}">Contact</a> <a href="{{ portal_url }}" rel="noopener">Portal</a></p>
             </div>
             <div class="col-lg-3 col-12 text-end">
-                <div class="social-area">
-                    <a href="#" aria-label="Facebook"><i class="lab la-facebook-f"></i></a>
-                    <a href="#" aria-label="YouTube"><i class="lab la-youtube"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="lab la-twitter"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="lab la-instagram"></i></a>
-                    <a href="#" aria-label="LinkedIn"><i class="lab la-linkedin"></i></a>
-                </div>
+                <p class="copyright-line">sahelplast4ce.com</p>
             </div>
         </div>
     </div>
