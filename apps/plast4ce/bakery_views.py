@@ -307,7 +307,8 @@ class ServiceDetailView(BuildableDetailView):
         return item
 
     def get_build_path(self):
-        return f'services/{self.kwargs.get("pk")}.html'
+        # Directory + index.html so GitHub Pages resolves /services/<id>/ (trailing slash URLs).
+        return f'services/{self.kwargs.get("pk")}/index.html'
 
     def build_queryset(self):
         # Override to handle list instead of QuerySet
@@ -375,7 +376,7 @@ class ProjectDetailView(BuildableDetailView):
         raise Http404('Project not found')
 
     def get_build_path(self):
-        return f'projects/{self.kwargs.get("pk")}.html'
+        return f'projects/{self.kwargs.get("pk")}/index.html'
 
     def build_queryset(self):
         # Override to handle list instead of QuerySet
@@ -452,7 +453,7 @@ class TeamDetailView(BuildableDetailView):
         return item
 
     def get_build_path(self):
-        return f'team/{self.kwargs.get("pk")}.html'
+        return f'team/{self.kwargs.get("pk")}/index.html'
 
     def build_queryset(self):
         # Override to handle list instead of QuerySet
