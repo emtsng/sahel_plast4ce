@@ -1,12 +1,13 @@
 /**
- * Sahel Plast4CE brand layer — aligned with mobile app tokens.
- * primary #1B5E20, secondary #00897B, accent #FFB300
+ * Sahel Plast4CE — official stem lockup (P + bottle + Sahel wordmark).
+ * Forest green field, sand/orange sun & “4”.
  */
 :root {
-  --sp-primary: #1b5e20;
-  --sp-primary-dark: #145218;
-  --sp-secondary: #00897b;
-  --sp-accent: #ffb300;
+  --sp-primary: #0f4d26;
+  --sp-primary-dark: #0a3d24;
+  --sp-secondary: #1b6b38;
+  --sp-accent: #e8a317;
+  --sp-sand: #c4874a;
   --sp-surface: #f8fafc;
   --sp-text: #111827;
   --sp-muted: #4b5563;
@@ -64,9 +65,9 @@ a:hover {
 .single-slide-item .overlay {
   background: linear-gradient(
     105deg,
-    rgba(20, 82, 24, 0.88) 0%,
-    rgba(27, 94, 32, 0.55) 45%,
-    rgba(0, 137, 123, 0.35) 100%
+    rgba(10, 61, 36, 0.9) 0%,
+    rgba(15, 77, 38, 0.58) 45%,
+    rgba(27, 107, 56, 0.38) 100%
   ) !important;
 }
 
@@ -76,17 +77,19 @@ a:hover {
   flex-shrink: 0;
 }
 
-.logo_navbar img,
-.logo_footer img {
-  height: 52px;
-  width: 52px;
-  max-width: 52px;
+.logo_navbar img {
+  height: 56px;
+  width: auto;
+  max-width: min(240px, 46vw);
   object-fit: contain;
+  display: block;
 }
 
 .logo_footer img {
-  filter: brightness(0) invert(1);
-  opacity: 0.95;
+  height: 56px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
 }
 
 .sticky-area.is-sticky {
