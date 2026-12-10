@@ -16,16 +16,20 @@
             <div class="container-fluid">
                 <div class="header-inner-box">
                     <div class="logo logo_navbar">
-                        <a class="navbar-brand" href="/">
+                        <a class="navbar-brand siteBrandLink" href="/" aria-label="{{ site_name }} — {{ brand_lockup_tagline }}">
                             <img
-                                class="siteBrandLockup"
-                                src="{% static 'plast4ce/img/logo-nav.png' %}?v=20251210claude"
-                                alt="{{ site_name }} — {{ brand_lockup_tagline }}"
-                                width="200"
-                                height="150"
+                                class="siteBrandMark"
+                                src="{% static 'plast4ce/img/logo-mark.png' %}?v=20251210nav2"
+                                alt=""
+                                width="56"
+                                height="56"
                                 decoding="async"
                                 fetchpriority="high"
                             >
+                            <span class="siteBrandCopy">
+                                <span class="siteBrandName">SAHEL PLAST<span class="siteBrandFour">4</span>CE</span>
+                                <span class="siteBrandTagline">{{ brand_lockup_tagline }}</span>
+                            </span>
                         </a>
                     </div>
                     <div class="main-menu">

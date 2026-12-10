@@ -1,6 +1,7 @@
 """Site copy sourced from SAHEL-Plast4CE company profile (PDF)."""
 
 SITE_NAME = 'Sahel Plast4CE'
+HERO_HEADLINE = 'Plastics for circular economy'
 TAGLINE = 'Plastic recovery & recycling'
 BRAND_LOCKUP_TAGLINE = 'PLASTIC RECOVERY & RECYCLING'
 OPERATING_STATES_LABEL = 'Gombe, Taraba & Abuja'
@@ -26,7 +27,7 @@ HERO_SLIDES = [
     {
         'image': 'plast4ce/img/carousel_slides/1.jpg',
         'eyebrow': SITE_NAME,
-        'title': TAGLINE,
+        'title': HERO_HEADLINE,
         'subtitle': HERO_SUBTITLE,
         'cta_label': 'Learn more',
         'cta_url_name': 'plast4ce:plast4ce_about',
