@@ -33,8 +33,9 @@ from apps.plast4ce.demo_content import (
     get_by_id,
 )
 from apps.plast4ce.models import GalleryImage, Project
+import os.path
+
 from django.conf import settings
-from fs import path
 
 
 def _project_image_url(item):
@@ -322,7 +323,7 @@ class ServiceDetailView(BuildableDetailView):
             # Prepare request and directory, then write the built file
             self.request = self.create_request(self.get_build_path())
             self.prep_directory(self.get_build_path())
-            target_path = path.join(settings.BUILD_DIR, self.get_build_path())
+            target_path = os.path.join(settings.BUILD_DIR, self.get_build_path())
             self.build_file(target_path, self.get_content())
 
     def get_context_data(self, **kwargs):
@@ -390,7 +391,7 @@ class ProjectDetailView(BuildableDetailView):
             # Prepare request and directory, then write the built file
             self.request = self.create_request(self.get_build_path())
             self.prep_directory(self.get_build_path())
-            target_path = path.join(settings.BUILD_DIR, self.get_build_path())
+            target_path = os.path.join(settings.BUILD_DIR, self.get_build_path())
             self.build_file(target_path, self.get_content())
 
     def get_context_data(self, **kwargs):
@@ -464,7 +465,10 @@ class TeamDetailView(BuildableDetailView):
         for item in self.get_queryset():
             self.kwargs = {'pk': item['id']}
             self.object = self.get_object()
-            self.build()
+            self.request = self.create_request(self.get_build_path())
+            self.prep_directory(self.get_build_path())
+            target_path = os.path.join(settings.BUILD_DIR, self.get_build_path())
+            self.build_file(target_path, self.get_content())
 
     def get_context_data(self, **kwargs):
         item = self.object

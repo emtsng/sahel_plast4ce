@@ -70,11 +70,17 @@ a:hover {
   ) !important;
 }
 
+.logo_navbar {
+  width: auto !important;
+  min-width: 52px;
+  flex-shrink: 0;
+}
+
 .logo_navbar img,
 .logo_footer img {
-  height: 48px;
-  width: auto;
-  max-width: 200px;
+  height: 52px;
+  width: 52px;
+  max-width: 52px;
   object-fit: contain;
 }
 
