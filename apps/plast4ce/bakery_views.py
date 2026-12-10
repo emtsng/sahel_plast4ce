@@ -25,6 +25,7 @@ from apps.plast4ce.demo_content import (
     SERVICE_ITEMS,
     GALLERY_IMAGES,
     GALLERY_VIDEOS,
+    OPERATING_STATES_LONG,
     SITE_NAME,
     TAGLINE,
     TESTIMONIALS,
@@ -128,7 +129,7 @@ class HomeView(BuildableListView):
             nav_section='home',
             meta_description=(
                 f'{SITE_NAME} — plastic collection, sorting, washing, and recyclate supply for PET and PP, '
-                'aligned with Nigeria’s plastic policy and EPR. Operations in Gombe and Taraba.'
+                f'aligned with Nigeria’s plastic policy and EPR. Operations in {OPERATING_STATES_LONG}.'
             ),
             hero_slides=HERO_SLIDES,
             home_about_label=HOME_ABOUT_LABEL,
@@ -145,9 +146,9 @@ class HomeView(BuildableListView):
                 },
                 {
                     'icon_class': 'las la-map-marked-alt',
-                    'count': 2,
+                    'count': 3,
                     'heading': 'States',
-                    'sub': 'Gombe & Taraba hub operations',
+                    'sub': 'Gombe, Taraba & Abuja hub operations',
                 },
                 {
                     'icon_class': 'las la-industry',
@@ -176,7 +177,7 @@ class AboutView(BuildableListView):
             page_heading='About us',
             breadcrumbs=[('/', 'Home'), (None, 'About')],
             meta_description=(
-                f'About {SITE_NAME}: circular plastics unit of {PARENT_COMPANY}, operating in Gombe and Taraba '
+                f'About {SITE_NAME}: circular plastics unit of {PARENT_COMPANY}, operating in {OPERATING_STATES_LONG} '
                 'with collection through washing and flaking for PET and PP.'
             ),
             about_intro=ABOUT_INTRO,
@@ -225,7 +226,7 @@ class FAQView(BuildableListView):
                 {
                     'q': 'Where does Sahel Plast4CE operate?',
                     'a': (
-                        'Collection, sorting, and processing are active in Gombe and Taraba States, with a roadmap '
+                        f'Collection, sorting, and processing are active in {OPERATING_STATES_LONG}, with a roadmap '
                         'to scale across Nigeria—supported by SAHEL Enerlog\'s logistics and port links.'
                     ),
                 },

@@ -77,12 +77,30 @@ a:hover {
   flex-shrink: 0;
 }
 
-.logo_navbar img {
-  height: 56px;
+.logo_navbar img.siteBrandLockup,
+.logo_navbar .siteBrandLockup {
+  height: auto;
   width: auto;
-  max-width: min(240px, 46vw);
+  max-height: 76px;
+  max-width: min(200px, 42vw);
   object-fit: contain;
   display: block;
+}
+
+.hero-area-content .main-btn.primary.hero-cta {
+  background: var(--sp-accent) !important;
+  border-color: var(--sp-accent) !important;
+  color: #1a1a1a !important;
+}
+
+.hero-area-content .main-btn.primary.hero-cta:hover {
+  background: var(--sp-sand) !important;
+  border-color: var(--sp-sand) !important;
+  color: #111827 !important;
+}
+
+.nav-link--portal {
+  font-weight: 700 !important;
 }
 
 .logo_footer img {

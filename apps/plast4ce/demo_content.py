@@ -1,7 +1,11 @@
 """Site copy sourced from SAHEL-Plast4CE company profile (PDF)."""
 
 SITE_NAME = 'Sahel Plast4CE'
-TAGLINE = 'Plastics for circular economy'
+TAGLINE = 'Plastic recovery & recycling'
+BRAND_LOCKUP_TAGLINE = 'PLASTIC RECOVERY & RECYCLING'
+OPERATING_STATES_LABEL = 'Gombe, Taraba & Abuja'
+OPERATING_STATES_LONG = 'Gombe, Taraba, and Abuja'
+PORTAL_URL = 'https://portal.sahelplast4ce.com'
 
 PARENT_COMPANY = 'SAHEL Enerlog Services Limited'
 COMPANY_WEBSITE_LABEL = 'www.sahelenerlog.com'
@@ -15,7 +19,7 @@ COMPANY_PROFILE_PDF = 'plast4ce/documents/SAHEL-Plast4CE-Profile.pdf'
 
 HERO_SUBTITLE = (
     'Industrial-scale recycling aligned with Nigeria’s plastic waste policy and NDCs—'
-    'from community collection in Gombe and Taraba to traceable PET and PP recyclate.'
+    f'from community collection in {OPERATING_STATES_LONG} to traceable PET and PP recyclate.'
 )
 
 HERO_SLIDES = [
@@ -40,7 +44,7 @@ HERO_SLIDES = [
     },
     {
         'image': 'plast4ce/img/carousel_slides/3.jpg',
-        'eyebrow': 'Gombe & Taraba',
+        'eyebrow': OPERATING_STATES_LABEL,
         'title': 'Community-first recycling',
         'subtitle': (
             'Fair pricing for reclaimers, cluster programmes, and logistics strength from SAHEL Enerlog—'
@@ -58,7 +62,7 @@ HOME_ABOUT_HIGHLIGHT = (
     f'{PARENT_COMPANY}, backed by logistics, haulage, and port infrastructure experience.'
 )
 HOME_ABOUT_BODY = (
-    'Operations start in Gombe and Taraba States and are designed to scale across Nigeria: '
+    f'Operations start in {OPERATING_STATES_LONG} and are designed to scale across Nigeria: '
     'collection and baling, community reclaimers networks, washing and flaking, with a roadmap to '
     'rPET and rPP pellets for converters and EPR partners.'
 )
@@ -76,7 +80,7 @@ ABOUT_INTRO = (
 
 ABOUT_OPERATIONS = (
     'With this foundation, we offer reliable collection, sorting, and industrial recycling of plastic—'
-    'starting in Gombe and Taraba States and designed to scale across Nigeria. Our aim is straightforward: '
+    f'starting in {OPERATING_STATES_LONG} and designed to scale across Nigeria. Our aim is straightforward: '
     'to keep plastics in circulation as a resource, not as pollution, while creating decent work and '
     'supporting Nigeria’s climate and circular economy goals.'
 )
@@ -229,7 +233,7 @@ PROJECT_ITEMS = [
         'id': 2,
         'title': 'National scale-up roadmap',
         'image': 'plast4ce/img/project/1.jpg',
-        'excerpt': 'Designed to expand beyond Gombe and Taraba with traceable flows and logistics strength.',
+        'excerpt': f'Designed to expand beyond {OPERATING_STATES_LONG} with traceable flows and logistics strength.',
         'body': (
             'Our model is built to scale: two sourcing models—industrial stations and community networks—'
             'create a diversified feedstock base and transparent material flows, with integrated logistics '
